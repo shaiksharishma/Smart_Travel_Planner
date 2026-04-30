@@ -1,109 +1,59 @@
-#Smart Travel Planner (C Project)
+Smart Travel Planner
 
+A C-based console application that finds the shortest path between locations using Dijkstra’s algorithm.
 
-##  Project Overview
+Algorithms Used
 
-The Smart Travel Planner is a console-based application written in C that helps users find the shortest route between two locations using Dijkstra’s Algorithm.
+ Dijkstra’s Algorithm → Finds shortest distance between source and destination
+ Graph Representation → Adjacency matrix to store distances
 
-It demonstrates core concepts of:
-
-* Graph theory
-* Shortest path algorithms
-* Data structures in C
-
----
-
-##  Key Features
-
-*  Finds shortest path between cities
-*  Displays route clearly (step-by-step)
-*  Calculates minimum distance
-*  Handles invalid inputs
-*  Simple and clean console UI
-
-##  Locations Supported
-
-```
-0 → New York
-1 → Boston
-2 → Philadelphia
-3 → Washington DC
-4 → Baltimore
-5 → Richmond
-
-
-##  Algorithm Used
-
-### Dijkstra’s Algorithm
-
-* Works on weighted graphs
-* Finds shortest distance from source to destination
-* Uses greedy approach
-
-
-##  Project Structure
+Project Structure
 
 cccproject/
-│── travel_planner.c      # Main program
-│── travel_planner.exe    # Executable (optional)
-│── README.md             # Documentation
-│── .vscode/              # Editor settings
+├── travel_planner.c      ← Main source code
+├── travel_planner.exe    ← Executable file
+└── .vscode/              ← VS Code configuration
 
 
+How to Run in VS Code
+
+Step 1: Open the folder in VS Code
 
 
-## Installation & Setup
+File → Open Folder → select cccproject/
 
-###  Step 1: Clone the Repository
 
-```bash
-git clone https://github.com/your-username/cccproject.git
-cd cccproject
-```
-
-###  Step 2: Compile
-
-```bash
+Step 2: Compile the program
 gcc travel_planner.c -o travel_planner
-```
 
-###  Step 3: Run
+Step 3: Run the program
 
-```bash
 ./travel_planner
-```
 
-*(Windows users: run `travel_planner.exe`)*
 
----
+(Windows users: run `travel_planner.exe`)
 
-##  Sample Run
+Usage
 
-```
-=== Smart Travel Planner ===
+1. View the list of available locations
+2. Enter source location index
+3. Enter destination location index
+4. The program displays:
 
-Enter source: 0
-Enter destination: 5
+   * Shortest path
+   * Minimum distance
 
-Shortest Path:
-New York → Philadelphia → Baltimore → Richmond
+Available Locations
 
-Distance: 9 units
-```
+* 0 → New York
+* 1 → Boston
+* 2 → Philadelphia
+* 3 → Washington DC
+* 4 → Baltimore
+* 5 → Richmond
 
----
+Output
 
-##  Limitations
+* Displays the shortest path between selected locations
+* Shows total distance
 
-* Fixed number of cities
-* Hardcoded graph (no dynamic input)
-* No graphical interface
-
----
-
-## Future Enhancements
-
-*  Add real-world map integration
-*  Load data from files or database
-*  Build GUI using Python/Java
-*  Convert to mobile/web app
